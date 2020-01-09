@@ -1,4 +1,5 @@
 ![](https://aspblogs.blob.core.windows.net/media/fredriknormen/WindowsLiveWriter/UsingWebServicesina3tierarchitecture_134F6/3tier_2.jpg)
+![](https://www.dotnetcurry.com/images/entity-framework-core/efcore-webapi/webapi-efcore-architecture.png)
 ![](https://www.videosharp.info/data/img/shop/webapi.png)
 ## TaskManager consists of:
 * Backend: ASP.NET Core Web API
